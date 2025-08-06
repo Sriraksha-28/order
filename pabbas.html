@@ -1,0 +1,112 @@
+
+<html>
+<head>
+  <title>SCOOP DELIGHT</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .menu, .form-box {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .menu img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .ice-cream {
+      margin-bottom: 20px;
+    }
+
+    .form-box {
+      max-width: 300px;
+ }
+
+    .form-box h2 {
+      text-align: center;
+    }
+
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+
+    .form-box button {
+      background-color: #ff5c8d;
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .form-box button:hover {
+      background-color: #ff3970;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="menu">
+      <div class="ice-cream">
+        <img src="https://c8.alamy.com/comp/2RT9P02/delicious-chocolate-ice-cream-with-wafer-sticks-donut-and-mint-in-glass-dessert-bowl-on-table-closeup-2RT9P02.jpg" width="200"
+        height="200" alt="Chocolate Blast"/>
+        <p><strong>Chocolate Blast</strong></p>
+      </div>
+      <div class="ice-cream">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVPH2VjUxMa9UeQdKb0RhZboz_meuqJDynTA&s" width="200" height="200" alt="Banana Split">
+        <p><strong>Strawberry Split</strong></p>
+      </div>
+      <div class="ice-cream">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToNb4qLVc8li_M2NHBfEl14DaVpUCmplY5lg&s" width="200" height="200" alt="Berry Delight">
+        <p><strong>chocolate scoop</strong></p>
+      </div>
+    </div>
+
+    <div class="form-box">
+      <h2>SCOOP DELIGHT</h2>
+      <img src="https://i.imgur.com/W5v3mZP.png" width="50" style="display:block; margin:auto;" alt="ice cream">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="text" id="phone" placeholder="Phone Number">
+      <input type="text" id="flavour" placeholder="Ice Cream Name">
+      <input type="number" id="quantity" placeholder="Quantity">
+      <button onclick="showOrder()">ORDER</button>
+    </div>
+  </div>
+
+  <script>
+    function showOrder() {
+      var name = document.getElementById("name").value;
+      var phone = document.getElementById("phone").value;
+      var flavour = document.getElementById("flavour").value;
+      var quantity = document.getElementById("quantity").value;
+
+      console.log("Name: " + name);
+      console.log("Phone Number: " + phone);
+      console.log("Flavour: " + flavour);
+      console.log("Quantity: " + quantity);
+    }
+  </script>
+
+</body>
+</html>
